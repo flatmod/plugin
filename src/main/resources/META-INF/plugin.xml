@@ -49,6 +49,10 @@
                 fieldName="INSTANCE"
                 implementationClass="me.jxsnack.flatmod.lang.FlatmodFileType"
         />
+        <lang.parserDefinition language="Flatmod"
+                               implementationClass="me.jxsnack.flatmod.lang.FlatmodParserDefinition"/>
+        <annotator language="Flatmod"
+                   implementationClass="me.jxsnack.flatmod.lang.FlatmodAnnotator"/>
     </extensions>
 
 </idea-plugin>
