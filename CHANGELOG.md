@@ -3,3 +3,8 @@
 # Plugin Changelog
 
 ## [Unreleased]
+
+- Added annotator for .fmod
+- Added error checking for .fmod
+- Added completions for .fmod
+- Added cyclic package import checking
