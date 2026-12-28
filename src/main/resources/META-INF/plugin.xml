@@ -40,6 +40,15 @@
                 level="ERROR"
                 implementationClass="me.jxsnack.flatmod.CyclicImportInspection"
         />
+
+        <!-- Language -->
+        <fileType
+                name="Flatmod"
+                language="Flatmod"
+                extensions="fmod"
+                fieldName="INSTANCE"
+                implementationClass="me.jxsnack.flatmod.lang.FlatmodFileType"
+        />
     </extensions>
 
 </idea-plugin>
