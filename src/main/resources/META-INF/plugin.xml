@@ -53,6 +53,8 @@
                                implementationClass="me.jxsnack.flatmod.lang.FlatmodParserDefinition"/>
         <annotator language="Flatmod"
                    implementationClass="me.jxsnack.flatmod.lang.FlatmodAnnotator"/>
+        <completion.contributor language="Flatmod"
+                                implementationClass="me.jxsnack.flatmod.lang.FlatmodCompletionContributor"/>
     </extensions>
 
 </idea-plugin>
