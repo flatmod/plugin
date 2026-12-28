@@ -5,16 +5,15 @@
 
     <!-- Public plugin name should be written in Title Case.
      Guidelines: https://plugins.jetbrains.com/docs/marketplace/best-practices-for-listing.html#plugin-name -->
-    <name>Plugin</name>
+    <name>Flatmod Development</name>
 
     <!-- A displayed Vendor name or Organization ID displayed on the Plugins Page. -->
-    <vendor url="https://www.yourcompany.com">YourCompany</vendor>
+    <vendor url="https://github.com/flatmod">JX_Snack</vendor>
 
     <!-- Description of the plugin displayed on the Plugin Page and IDE Plugin Manager.
          Guidelines: https://plugins.jetbrains.com/docs/marketplace/best-practices-for-listing.html#plugin-description -->
     <description><![CDATA[
-        Enter short description for your plugin here.<br>
-        <em>most HTML tags may be used</em>
+        Flatmod support for IntelliJ, simplifying project management.
         ]]></description>
 
     <!-- Product and plugin compatibility requirements.
@@ -31,6 +30,16 @@
         <errorHandler implementation="com.intellij.diagnostic.JetBrainsMarketplaceErrorReportSubmitter"/>
         <toolWindow id="MyToolWindow" factoryClass="me.jxsnack.flatmod.MyToolWindowFactory"
                     icon="AllIcons.Toolwindows.ToolWindowPalette"/>
+
+        <localInspection
+                language="JAVA"
+                shortName="FlatmodCyclicImport"
+                displayName="Cyclic package import in Flatmod project"
+                groupName="Java"
+                enabledByDefault="true"
+                level="ERROR"
+                implementationClass="me.jxsnack.flatmod.CyclicImportInspection"
+        />
     </extensions>
 
 </idea-plugin>
