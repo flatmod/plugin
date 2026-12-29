@@ -1,4 +1,4 @@
-package me.jxsnack.flatmod.lang
+package lang
 
 import com.intellij.icons.AllIcons
 import com.intellij.lang.Language

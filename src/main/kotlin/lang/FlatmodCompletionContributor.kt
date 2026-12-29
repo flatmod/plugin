@@ -1,4 +1,4 @@
-package me.jxsnack.flatmod.lang
+package lang
 
 import com.intellij.codeInsight.completion.AddSpaceInsertHandler
 import com.intellij.codeInsight.completion.CompletionContributor

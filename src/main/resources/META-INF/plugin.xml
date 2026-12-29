@@ -45,14 +45,14 @@
                 language="Flatmod"
                 extensions="fmod"
                 fieldName="INSTANCE"
-                implementationClass="me.jxsnack.flatmod.lang.FlatmodFileType"
+                implementationClass="lang.FlatmodFileType"
         />
         <lang.parserDefinition language="Flatmod"
-                               implementationClass="me.jxsnack.flatmod.lang.FlatmodParserDefinition"/>
+                               implementationClass="lang.FlatmodParserDefinition"/>
         <annotator language="Flatmod"
-                   implementationClass="me.jxsnack.flatmod.lang.FlatmodAnnotator"/>
+                   implementationClass="lang.FlatmodAnnotator"/>
         <completion.contributor language="Flatmod"
-                                implementationClass="me.jxsnack.flatmod.lang.FlatmodCompletionContributor"/>
+                                implementationClass="lang.FlatmodCompletionContributor"/>
     </extensions>
 
 </idea-plugin>

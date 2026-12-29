@@ -1,4 +1,4 @@
-package me.jxsnack.flatmod.lang
+package lang
 
 import com.intellij.extapi.psi.ASTWrapperPsiElement
 import com.intellij.extapi.psi.PsiFileBase

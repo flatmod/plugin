@@ -1,4 +1,4 @@
-package me.jxsnack.flatmod.lang
+package lang
 
 import com.intellij.lang.annotation.AnnotationHolder
 import com.intellij.lang.annotation.Annotator
