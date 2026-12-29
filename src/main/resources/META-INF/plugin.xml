@@ -13,7 +13,8 @@
     <!-- Description of the plugin displayed on the Plugin Page and IDE Plugin Manager.
          Guidelines: https://plugins.jetbrains.com/docs/marketplace/best-practices-for-listing.html#plugin-description -->
     <description><![CDATA[
-        Flatmod support for IntelliJ, simplifying project management.
+        Flatmod support for IntelliJ, which adds cyclic import checking, .fmod file syntax highlighting and completion
+        and general developer QOL such as the sidebar and configuration tasks.
         ]]></description>
 
     <!-- Product and plugin compatibility requirements.
@@ -59,7 +60,7 @@
                     anchor="right"
                     icon="AllIcons.Nodes.Module"
                     factoryClass="tool.FlatmodToolWindowFactory"/>
-        
+
         <configurationType implementation="tool.FlatmodConfigurationType"/>
     </extensions>
 
