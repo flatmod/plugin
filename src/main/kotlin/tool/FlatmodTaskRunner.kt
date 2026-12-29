@@ -65,7 +65,7 @@ internal object FlatmodTaskRunner {
                     override fun actionPerformed(e: AnActionEvent) = run(project, file, task)
 
                     override fun update(e: AnActionEvent) {
-                        e.presentation.isEnabled = handler.isProcessTerminating
+                        e.presentation.isEnabled = !handler.isProcessTerminating
                     }
 
                     override fun getActionUpdateThread(): ActionUpdateThread {
@@ -76,7 +76,7 @@ internal object FlatmodTaskRunner {
                     override fun actionPerformed(e: AnActionEvent) = handler.destroyProcess()
 
                     override fun update(e: AnActionEvent) {
-                        e.presentation.isEnabled = isTerminated()
+                        e.presentation.isEnabled = !isTerminated()
                     }
 
                     override fun getActionUpdateThread(): ActionUpdateThread {
