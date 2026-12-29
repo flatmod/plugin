@@ -53,6 +53,12 @@
                    implementationClass="lang.FlatmodAnnotator"/>
         <completion.contributor language="Flatmod"
                                 implementationClass="lang.FlatmodCompletionContributor"/>
+
+        <!-- Tooling -->
+        <toolWindow id="Flatmod"
+                    anchor="right"
+                    icon="AllIcons.Nodes.Module"
+                    factoryClass="tool.FlatmodToolWindowFactory"/>
     </extensions>
 
 </idea-plugin>
