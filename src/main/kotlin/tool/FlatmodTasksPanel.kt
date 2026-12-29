@@ -195,10 +195,14 @@ class FlatmodTasksPanel(private val project: Project) {
         }
     }
 
-    private fun runTask(task: TaskEntry) {
-        val task = task
+    private fun runTask(entry: TaskEntry) {
         ApplicationManager.getApplication().invokeLater {
-            FlatmodTaskRunner.run(project, task.file, task.task)
+            val file = entry.file
+            if (file != null && entry.task.isJavaTask) {
+                FlatmodRunConfiguration.launch(project, file, entry.task)
+            } else {
+                FlatmodTaskRunner.run(project, file, entry.task)
+            }
         }
     }
 }

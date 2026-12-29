@@ -59,6 +59,8 @@
                     anchor="right"
                     icon="AllIcons.Nodes.Module"
                     factoryClass="tool.FlatmodToolWindowFactory"/>
+        
+        <configurationType implementation="tool.FlatmodConfigurationType"/>
     </extensions>
 
 </idea-plugin>
